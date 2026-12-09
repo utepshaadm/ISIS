@@ -13,7 +13,7 @@ class ISIS:
         self.deck.append(self.deck.pop(0))
         self.deck.append(self.deck.pop(0))
         p = self.deck[0]
-        self.deck.append(self.deck.pop(self.deck[0]))
+        self.deck.append(self.deck.pop(p))
         return self.deck[p] % 26
          
     def encrypt_letter(self, letter):
