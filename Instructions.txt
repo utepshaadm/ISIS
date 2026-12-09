@@ -20,6 +20,6 @@ Keystream procedure:
 
 With decks facing up, take one card off the front and place it in the rear. Do this again so that we've done this part exactly twice. 
 
-Next, take the first card's value, locate it's position in the deck and pull that card and place it at the end. Finally, lookup the position value of the first card and again lookuo the position of that card you and that card you add with the plaintext letter modulo 26. Decryption is simply ciphertext subtracted by the keystream card modulo 26.
+Next, take the first card's value amd remove the card in that numbered position and place it in the rear. Locate the new card in the original and do a lookup of its value position and that card you add with the plaintext letter modulo 26. Decryption is simply ciphertext subtracted by the keystream card modulo 26.
 
 
