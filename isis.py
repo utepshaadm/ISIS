@@ -1,4 +1,4 @@
-''' Isis Card Cipher'''
+' Isis Card Cipher'''
 ''' by KryptoMagick (Karl Zander) '''
 from random import shuffle
 
@@ -12,8 +12,9 @@ class ISIS:
     def ksa(self):
         self.deck.append(self.deck.pop(0))
         self.deck.append(self.deck.pop(0))
+        p = self.deck[0]
         self.deck.append(self.deck.pop(self.deck[0]))
-        return self.deck[self.deck[self.deck[0]]] % 26
+        return self.deck[p] % 26
          
     def encrypt_letter(self, letter):
         num = ord(letter) - 65
@@ -40,10 +41,3 @@ class ISIS:
             letter = self.decrypt_letter(letters[x])
             ptxt.append(letter)
         return "".join(ptxt)
-        
-isis = ISIS()
-isis.gen_rand_decks()
-m = [chr(65)] * 100000
-msg = "".join(m)
-ctxt = isis.encrypt(msg)
-print(ctxt)
